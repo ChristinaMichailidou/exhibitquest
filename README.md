@@ -1,16 +1,45 @@
-# React + Vite
+# ExhibitQuest
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ExhibitQuest is an interactive museum quiz application that turns an exhibition visit into a game-like experience.
 
-Currently, two official plugins are available:
+Users choose a museum exhibition and start a quest based on the exhibits included in that exhibition. For each exhibit, the user scans a QR code and answers a related quiz question. Correct answers award points and unlock puzzle pieces. The application also includes a local leaderboard where players can compare their scores.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Exhibition selection
+- QR code scanning for museum exhibits
+- Quiz questions connected to specific exhibits
+- Points system for correct answers
+- Puzzle unlocking after correct answers
+- Local leaderboard
+- Avatar selection
+- Rules modal
+- Certificate screen
+- Sound effects for correct and wrong answers
+- Responsive interface for web and mobile use
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- jsQR
+- React Webcam
+- React QR Code
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How It Works
+1. The user selects a museum exhibition.
+2. The quest begins with exhibits from the selected exhibition.
+3. The user scans the QR code of an exhibit.
+4. A question related to that exhibit appears.
+5. If the user answers correctly, they earn points.
+6. Correct answers unlock parts of a puzzle.
+7. The user's score can appear on the local leaderboard.
+
+## Installation
+
+- Clone the repository: git clone
+- Install dependencies:npm install
+- Start the development server: npm run dev
+- Then open the local URL shown in the terminal.
