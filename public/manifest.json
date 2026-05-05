@@ -1,0 +1,25 @@
+{
+  "name": "ExhibitQuest",
+  "short_name": "ExhibitQuest",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "description": "A fun mini quiz game for discovering and exploring art exhibitions around the museum.",
+  "dir": "ltr",
+  "lang": "en-US",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/museum-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/museum-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

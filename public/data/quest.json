@@ -1,0 +1,296 @@
+{
+  "quests": [
+    {
+      "id": "quest-01",
+      "quest": {
+        "el": "Αρχαία Ελλάδα",
+        "en": "Ancient Greece"
+      },
+      "difficulty":"Εύκολo",
+      "image": "/images/ancient-greece.png",
+      "stages": [
+        {
+          "id": "stage-01",
+          "exhibit": {
+            "el": "Μελανόμορφος Αμφορέας",
+            "en": "Black-Figure Amphora"
+          },
+          "image": "/images/ancient-greece/black_figure_amphora.png",
+          "question": {
+            "el": "Ποια τεχνική χρησιμοποιήθηκε;",
+            "en": "Which technique was used?"
+          },
+          "options": {
+            "el": ["Μελανόμορφη", "Ερυθρόμορφη", "Ψηφιδωτό", "Λευκόμορφη"],
+            "en": ["Black-figure", "Red-figure", "Mosaic", "White-ground"]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Η μελανόμορφη τεχνική ήταν πολύ δημοφιλής στην αρχαία Ελλάδα.",
+            "en": "The black-figure technique was very popular in ancient Greece."
+          }
+        },
+        {
+          "id": "stage-02",
+          "exhibit": {
+            "el": "Κούρος",
+            "en": "Kouros"
+          },
+          "image": "/images/ancient-greece/kouros.png",
+          "question": {
+            "el": "Τι αναπαριστά συνήθως ένας κούρος;",
+            "en": "What does a kouros usually represent?"
+          },
+          "options": {
+            "el": ["Νέο άνδρα", "Θεός", "Ζώο", "Πολεμικό πλοίο"],
+            "en": ["A young man", "A god", "An animal", "A warship"]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Οι κούροι είναι αγάλματα νέων ανδρών της αρχαϊκής περιόδου.",
+            "en": "Kouroi are statues of young men from the Archaic period."
+          }
+        },
+        {
+          "id": "stage-03",
+          "exhibit": {
+            "el": "Δισκοβόλος",
+            "en": "Discus Thrower"
+          },
+          "image": "/images/ancient-greece/agalma-diskovolou.png",
+          "question": {
+            "el": "Ποιο άθλημα απεικονίζει το άγαλμα του Δισκοβόλου;",
+            "en": "Which sport is depicted in the statue of the Discus Thrower?"
+          },
+          "options": {
+            "el": ["Ρίψη δίσκου", "Πάλη", "Τρέξιμο", "Άλμα"],
+            "en": ["Discus throw", "Wrestling", "Running", "Jumping"]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Ο Δισκοβόλος του Μύρωνα είναι ένα από τα πιο διάσημα αγάλματα της αρχαίας Ελλάδας.",
+            "en": "Myron’s Discus Thrower is one of the most famous statues of ancient Greece."
+          }
+        },
+        {
+          "id": "stage-04",
+          "exhibit": {
+            "el": "Αθηνά Παρθένος",
+            "en": "Athena Parthenos"
+          },
+          "image": "/images/ancient-greece/goddess-athena.png",
+          "question": {
+            "el": "Σε ποια πόλη ήταν προστάτιδα η θεά Αθηνά;",
+            "en": "Which city was goddess Athena the patron of?"
+          },
+          "options": {
+            "el": ["Αθήνα", "Σπάρτη", "Κόρινθος", "Θήβα"],
+            "en": ["Athens", "Sparta", "Corinth", "Thebes"]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Η θεά Αθηνά ήταν η προστάτιδα της πόλης της Αθήνας.",
+            "en": "Goddess Athena was the patron deity of the city of Athens."
+          }
+        },
+        {
+          "id": "stage-05",
+          "exhibit": {
+            "el": "Αρχαίο Αγγείο",
+            "en": "Ancient Vase"
+          },
+          "image": "/images/ancient-greece/arxaio-aggeio.png",
+          "question": {
+            "el": "Για ποιο λόγο χρησιμοποιούνταν συχνά τα αρχαία αγγεία;",
+            "en": "What were ancient vases often used for?"
+          },
+          "options": {
+            "el": [
+              "Αποθήκευση υγρών και τροφίμων",
+              "Μόνο ως παιχνίδια",
+              "Για μουσική",
+              "Για γραφή νόμων"
+            ],
+            "en": [
+              "Storing liquids and food",
+              "Only as toys",
+              "For music",
+              "For writing laws"
+            ]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Τα αρχαία αγγεία είχαν πρακτική αλλά και καλλιτεχνική χρήση στην καθημερινή ζωή.",
+            "en": "Ancient vases had both practical and artistic uses in daily life."
+          }
+        }
+      ]
+    },
+    {
+      "id": "quest-02",
+      "quest": {
+        "el": "Αναγέννηση",
+        "en": "Renaissance"
+      },
+      "difficulty":"Μεσαίο",
+      "image": "/images/renaissance.png",
+      "stages": [
+        {
+          "id": "stage-01",
+          "exhibit": {
+            "el": "Μόνα Λίζα",
+            "en": "Mona Lisa"
+          },
+          "image": "/images/renaissance/mona-lisa.png",
+          "question": {
+            "el": "Ποιος ζωγράφισε το έργο;",
+            "en": "Who painted this work?"
+          },
+          "options": {
+            "el": [
+              "Λεονάρντο ντα Βίντσι",
+              "Μιχαήλ Άγγελος",
+              "Ραφαήλ",
+              "Ντονατέλο"
+            ],
+            "en": [
+              "Leonardo da Vinci",
+              "Michelangelo",
+              "Raphael",
+              "Donatello"
+            ]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Η Μόνα Λίζα είναι ένα από τα πιο διάσημα έργα του Λεονάρντο.",
+            "en": "The Mona Lisa is one of Leonardo’s most famous works."
+          }
+        },
+        {
+          "id": "stage-02",
+          "exhibit": {
+            "el": "Δημιουργία του Αδάμ",
+            "en": "The Creation of Adam"
+          },
+          "image": "/images/renaissance/dimiourgia-adam.png",
+          "question": {
+            "el": "Σε ποιο διάσημο κτήριο βρίσκεται το έργο;",
+            "en": "In which famous building is this work located?"
+          },
+          "options": {
+            "el": [
+              "Στην Καπέλα Σιστίνα",
+              "Στο Λούβρο",
+              "Στον Παρθενώνα",
+              "Στο Κολοσσαίο"
+            ],
+            "en": [
+              "In the Sistine Chapel",
+              "In the Louvre",
+              "In the Parthenon",
+              "In the Colosseum"
+            ]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Η «Δημιουργία του Αδάμ» είναι μέρος της οροφής της Καπέλα Σιστίνα, έργο του Μιχαήλ Αγγέλου.",
+            "en": "The Creation of Adam is part of the Sistine Chapel ceiling, painted by Michelangelo."
+          }
+        },
+        {
+          "id": "stage-03",
+          "exhibit": {
+            "el": "Η Σχολή των Αθηνών",
+            "en": "The School of Athens"
+          },
+          "image": "/images/renaissance/sxolh-athinon.png",
+          "question": {
+            "el": "Ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+            "en": "Which artist created this work?"
+          },
+          "options": {
+            "el": [
+              "Ραφαήλ",
+              "Τιτσιάνο",
+              "Μποττιτσέλι",
+              "Λεονάρντο ντα Βίντσι"
+            ],
+            "en": [
+              "Raphael",
+              "Titian",
+              "Botticelli",
+              "Leonardo da Vinci"
+            ]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Η «Σχολή των Αθηνών» είναι ένα από τα σημαντικότερα έργα του Ραφαήλ και απεικονίζει μεγάλους φιλοσόφους της αρχαιότητας.",
+            "en": "The School of Athens is one of Raphael’s most important works and depicts great philosophers of antiquity."
+          }
+        },
+        {
+          "id": "stage-04",
+          "exhibit": {
+            "el": "Η Γέννηση της Αφροδίτης",
+            "en": "The Birth of Venus"
+          },
+          "image": "/images/renaissance/gennisi-afroditis.png",
+          "question": {
+            "el": "Ποιος ζωγράφος δημιούργησε το έργο;",
+            "en": "Which painter created this work?"
+          },
+          "options": {
+            "el": [
+              "Σάντρο Μποττιτσέλι",
+              "Ραφαήλ",
+              "Ντονατέλο",
+              "Καραβάτζιο"
+            ],
+            "en": [
+              "Sandro Botticelli",
+              "Raphael",
+              "Donatello",
+              "Caravaggio"
+            ]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Η «Γέννηση της Αφροδίτης» είναι από τα πιο γνωστά έργα της ιταλικής Αναγέννησης.",
+            "en": "The Birth of Venus is one of the best-known works of the Italian Renaissance."
+          }
+        },
+        {
+          "id": "stage-05",
+          "exhibit": {
+            "el": "Δαβίδ",
+            "en": "David"
+          },
+          "image": "/images/renaissance/david.png",
+          "question": {
+            "el": "Από ποιο υλικό είναι φτιαγμένο το διάσημο άγαλμα του Μιχαήλ Αγγέλου;",
+            "en": "What material is Michelangelo’s famous statue made of?"
+          },
+          "options": {
+            "el": ["Μάρμαρο", "Μπρούντζο", "Ξύλο", "Πηλό"],
+            "en": ["Marble", "Bronze", "Wood", "Clay"]
+          },
+          "correct": 0,
+          "prize": "150",
+          "fact": {
+            "el": "Ο «Δαβίδ» του Μιχαήλ Αγγέλου είναι μαρμάρινο άγαλμα και θεωρείται αριστούργημα της γλυπτικής.",
+            "en": "Michelangelo’s David is a marble statue and is considered a masterpiece of sculpture."
+          }
+        }
+      ]
+    }
+  ]
+}
